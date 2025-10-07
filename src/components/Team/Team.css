@@ -1,0 +1,23 @@
+.team-bg-image-1 {
+  background-image: url("../../assets/card-image-1.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.team-bg-image-2 {
+  background-image: url("../../assets/card-image-2.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.team-bg-image-3 {
+  background-image: url("../../assets/card-image-3.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.team-bg-image-4 {
+  background-image: url("../../assets/card-image-4.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}

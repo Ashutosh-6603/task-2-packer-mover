@@ -1,0 +1,5 @@
+.bg-image {
+  background-image: url("../../assets/footer-bg-image.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}

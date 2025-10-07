@@ -1,0 +1,51 @@
+.bg-image {
+  background-image: url("../../assets/testimonials-background-image.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.carousel-container {
+  padding: 20px 20px;
+}
+
+@media (max-width: 767px) {
+  .carousel-container {
+    padding: 0 10px;
+  }
+}
+
+.custom-dot-list-style {
+  bottom: -40px;
+}
+
+.custom-dot-list-style button {
+  border: none;
+  background: #cbd5e0;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.custom-dot-list-style .react-multi-carousel-dot--active button {
+  background: #ffffff;
+  transform: scale(1.2);
+}
+
+.react-multi-carousel-item {
+  transition: transform 0.5s ease-in-out;
+}
+
+@media (max-width: 639px) {
+  .slider {
+    padding: 0 8px;
+  }
+}
+
+.container-size {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}

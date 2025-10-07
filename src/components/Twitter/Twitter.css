@@ -1,0 +1,23 @@
+.carousel {
+  display: flex;
+  animation: scroll 15s linear infinite;
+  width: calc(300%);
+}
+
+.carousel:hover {
+  animation-play-state: paused;
+}
+
+.carousel-item {
+  flex: 0 0 33.333%;
+  padding: 0 20px;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

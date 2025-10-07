@@ -1,0 +1,5 @@
+.form-bg-image {
+  background-image: url("../../assets/form-bg-image.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}

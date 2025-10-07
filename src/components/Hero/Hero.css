@@ -1,0 +1,5 @@
+.hero-bg-image {
+  background-image: url("../../assets/hero-background-image.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}

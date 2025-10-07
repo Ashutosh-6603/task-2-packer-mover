@@ -1,0 +1,59 @@
+.provide-bg-image-1 {
+  background-image: url("../../assets/truck-1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.provide-bg-image-2 {
+  background-image: url("../../assets/truck-2.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.provide-bg-image-3 {
+  background-image: url("../../assets/truck-3.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.provide-bg-image-4 {
+  background-image: url("../../assets/image-4.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.provide-bg-image-5 {
+  background-image: url("../../assets/truck-1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.provide-bg-image-6 {
+  background-image: url("../../assets/truck-2.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.provide-bg-image-7 {
+  background-image: url("../../assets/truck-3.jpeg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.provide-bg-image-8 {
+  background-image: url("../../assets/image-4.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.group:hover .transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
+
+.group:hover .transition-opacity {
+  transition-property: opacity;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
